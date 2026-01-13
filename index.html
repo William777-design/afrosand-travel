@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Afrosand Travel — Explore with confidence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#home">Afrosand <span>Travel</span></a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Afrosand Travel</h1>
+        <p class="lead">Curated trips across Africa and beyond — safe, seamless, and unforgettable.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#services">Explore Services</a>
+          <a class="btn ghost" href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p class="sub">Tailored travel planning for every type of traveler.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Custom Tours</h3>
+            <p>Design a trip that fits your interests and pace—wildlife, culture, beaches, and more.</p>
+          </article>
+          <article class="card">
+            <h3>Group Travel</h3>
+            <p>Join guided group departures led by experienced local partners.</p>
+          </article>
+          <article class="card">
+            <h3>Logistics & Support</h3>
+            <p>Flights, transfers, insurance, and 24/7 support during your journey.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="destinations" class="section alt">
+      <div class="container">
+        <h2>Featured Destinations</h2>
+        <div class="dest-grid">
+          <div class="dest-item" style="background-image:url('https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?auto=format&fit=crop&w=1200&q=60')">
+            <div class="dest-label">Kenya — Safari</div>
+          </div>
+          <div class="dest-item" style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=60')">
+            <div class="dest-label">Morocco — Culture</div>
+          </div>
+          <div class="dest-item" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=60')">
+            <div class="dest-label">Seychelles — Beaches</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2>What Travelers Say</h2>
+        <div class="testimonials">
+          <blockquote class="testimonial">
+            “Afrosand planned our honeymoon perfectly — everything was seamless and magical.”
+            <cite>— Amina & Daniel</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            “Local guides were top-notch and the whole team supported us 24/7.”
+            <cite>— Kwame</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt contact">
+      <div class="container">
+        <h2>Get in Touch</h2>
+        <p>Tell us where you want to go and we'll handle the rest.</p>
+        <form class="contact-form" action="#" onsubmit="return false;">
+          <input type="text" placeholder="Your name" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Message" rows="4" required></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <strong>Afrosand Travel</strong> — Explore confidently. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
